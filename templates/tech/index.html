@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+    <header>
+        <img src="{% static 'assets/logo.jpg' %}" alt="Computador" class="logo">
+    </header>
+    <main>
+        <h1>Autenticação com OAuth 2.0</h1>
+        <div class="social-media">
+            <div class="social-media-details">
+                <a href="http://127.0.0.1:8000/accounts/github/login/?process=login">
+                    <img src="{% static 'assets/github.svg' %}" alt="Ícone para realizar a autenticação com GitHub" class="social-media-icon">
+                    <p>GitHub</p>
+                </a>
+            </div>
+        </div>
+    </main>
+{% endblock %}
